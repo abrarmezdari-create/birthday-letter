@@ -1,0 +1,75 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: url("download\ \(6\).jpg");
+  background-size: contain;       /* toute l'image visible */
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+
+}
+.gg{
+    position: absolute;
+ 
+  left: 25%;
+  width: 50%;  
+  top: 100px;
+
+
+    margin: 0%;
+    
+}
+div>div>img{
+    height: 200px;
+    width: 200px; 
+    position: relative;
+    left: 35%;
+    border-radius: 27%;
+
+
+}
+
+h1{
+    font-size: 20px;
+    
+    text-align: center;
+    color: brown;}
+h2{
+    font-size: 15px;
+    text-align: center;
+    color: rgb(250, 197, 133);
+
+}
+h3{
+    font-size: 12px;
+    text-align: center;
+}
+ul {
+    text-align:justify;
+    list-style-position: inside;
+    margin-left: 45%;
+    font-size: 10px;
+
+    
+}
+p{
+    text-align: center;
+
+}
+a{
+        color: rgb(241, 103, 103);
+        font-size: 10px;
+
+
+}
+hr{
+    border-width: 0.5px;
+background-color: brown;
+width: 43%;
+}
+h3{
+    color: rgb(165, 67, 67);
+}
